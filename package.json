@@ -1,0 +1,15 @@
+{
+  "name": "helix-atlas",
+  "version": "1.2.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/verify.mjs && node scripts/verify-protocol.mjs && node scripts/verify-bootstrap.mjs && node src/dock-run-verify.mjs && node scripts/verify-alcohol-design.mjs && node scripts/verify-boiling-references.mjs && node scripts/verify-flexibility.mjs",
+    "test:browser": "node scripts/verify-browser.mjs",
+    "start": "node scripts/preview.mjs"
+  },
+  "devDependencies": { "esbuild": "0.25.12" }
+}
